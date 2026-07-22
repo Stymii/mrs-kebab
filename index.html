@@ -1,0 +1,268 @@
+Da. Pot crea un site web complet pentru MRS Kebab.
+
+Mai jos este un exemplu de pagină într-un singur fișier (index.html). Salvează-l ca index.html și deschide-l în browser.
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MRS Kebab</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#c62828;
+    color:white;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:32px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    height:70vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:55px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+h3{
+    color:#c62828;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h4{
+    color:#c62828;
+    margin-bottom:10px;
+}
+
+.review{
+    background:white;
+    margin:15px 0;
+    padding:20px;
+    border-left:5px solid orange;
+    border-radius:8px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+iframe{
+    width:100%;
+    height:350px;
+    border:none;
+    border-radius:12px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>MRS Kebab</h1>
+
+<nav>
+<a href="#despre">Despre</a>
+<a href="#meniu">Meniu</a>
+<a href="#recenzii">Recenzii</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h2>MRS Kebab</h2>
+
+<p>Shaorma • Kebab • Specialități Libaneze</p>
+
+<a class="btn" href="tel:0786661111">Sună acum</a>
+
+</div>
+
+</section>
+
+<section id="despre">
+
+<h3>Despre noi</h3>
+
+<p>
+Bine ai venit la <strong>MRS Kebab</strong>!
+Preparăm zilnic shaorma, kebab și specialități libaneze din ingrediente proaspete.
+</p>
+
+<br>
+
+<p>
+⭐ Rating Google: <strong>4.5 / 5</strong><br>
+📍 Strada Ștefan Cel Mare 2, Berceni<br>
+💰 Preț mediu: 20–40 lei
+</p>
+
+</section>
+
+<section id="meniu">
+
+<h3>Meniu</h3>
+
+<div class="cards">
+
+<div class="card">
+<h4>🌯 Shaorma</h4>
+<p>Pui</p>
+<p>Vită</p>
+<p>Berbecuț</p>
+</div>
+
+<div class="card">
+<h4>🥙 Specialități</h4>
+<p>Kebab</p>
+<p>Lebanese Ram</p>
+<p>Meniu complet</p>
+</div>
+
+<div class="card">
+<h4>🥗 Extra</h4>
+<p>Opțiuni vegane</p>
+<p>Sosuri</p>
+<p>Băuturi</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="recenzii">
+
+<h3>Recenzii</h3>
+
+<div class="review">
+⭐⭐⭐⭐⭐<br><br>
+"The best food experience I had in a long time."
+<br><br>
+<b>Denis Minea</b>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐<br><br>
+"Top-tier street food experience in Berceni."
+<br><br>
+<b>Dan M.</b>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h3>Contact</h3>
+
+<p><b>Adresă:</b> Strada Ștefan Cel Mare 2, Berceni</p>
+
+<br>
+
+<p><b>Telefon:</b> 0786 661 111</p>
+
+<br>
+
+<p><b>Program:</b> 10:00 - 22:00</p>
+
+<br><br>
+
+<iframe
+src="https://maps.google.com/maps?q=Strada%20Stefan%20Cel%20Mare%202%20Berceni&t=&z=15&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+<footer>
+
+<h2>MRS Kebab</h2>
+
+<p>© 2026 Toate drepturile rezervate.</p>
+
+</footer>
+
+</body>
+</html>
+
+
+Acesta este un site de bază, funcțional și responsive. Dacă dorești un aspect mai profesional, pot crea o versiune modernă cu:
+
+🍔 animații și efecte elegante;
+📸 galerie foto;
+🛒 buton de comandă online;
+📱 design premium pentru telefon și PC;
+🌙 temă modernă în stilul restaurantelor mari (KFC, Spartan, Mesopotamia etc.).
+
